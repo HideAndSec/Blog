@@ -247,7 +247,7 @@ In case PKINIT authentication fails with "Object SID mismatch between certificat
 
 ### Template Attacks - ESC1, 2, 3, 9, 10, 13, 14, 15, 17
 
-![](<.gitbook/assets/image (1).png>)
+[![image-1640805125672.png](/uploads/images/gallery/2021-12/scaled-1680-/mlK5E1SH1D1CzLOG-image-1640805125672.png)](/uploads/images/gallery/2021-12/mlK5E1SH1D1CzLOG-image-1640805125672.png)
 
 * **ESC1** : SAN authorized & Low Privileged Users can enroll & Authentication EKU
 * **ESC2** : Low Privileged Users can enroll & Any or No EKU
