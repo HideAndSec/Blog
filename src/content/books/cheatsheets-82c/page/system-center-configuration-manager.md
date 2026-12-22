@@ -57,7 +57,7 @@ git checkout -b v6.2.5 tags/v6.2.5
 make
 
 cd ..
-hashcat/hashcat -m 19850 --force -a 0 hash.txt /usr/share/wordlists/rockyou.txtou.txt
+hashcat/hashcat -m 19850 --force -a 0 hash.txt /usr/share/wordlists/rockyou.txt
 ```
 
 Finally request the media, decrypt it with the password and retrieve sensitive information inside:
